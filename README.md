@@ -40,8 +40,8 @@ Pix, cartão de débito, cartão de crédito e dinheiro.
 
 ## Identidade visual
 
-- Logo oficial: `assets/logo.png`
-- Foto da barbearia: `assets/barbearia.jpg`
+- Logo oficial: `assets/logotipo barbearia titio.png`
+- Foto da barbearia: `assets/barbearia.png`
 
 ## Sobre o site
 
